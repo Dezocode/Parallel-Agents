@@ -44,8 +44,8 @@ ParallelAgents is a revolutionary approach to AI-assisted development that enabl
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/parallel-agents-workflow.git
-   cd parallel-agents-workflow
+   git clone https://github.com/Dezocode/Parallel-Agents.git
+   cd Parallel-Agents
    ```
 
 2. **Make scripts executable**:
@@ -74,10 +74,10 @@ ParallelAgents is a revolutionary approach to AI-assisted development that enabl
 ### Setup
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/parallel-agents-workflow.git
+git clone https://github.com/Dezocode/Parallel-Agents.git
 
 # Navigate to directory
-cd parallel-agents-workflow
+cd Parallel-Agents
 
 # Make all scripts executable
 chmod +x *.sh
@@ -258,8 +258,8 @@ We welcome contributions! Please see our contributing guidelines:
 
 ```bash
 # Fork and clone the repository
-git clone https://github.com/your-username/parallel-agents-workflow.git
-cd parallel-agents-workflow
+git clone https://github.com/Dezocode/Parallel-Agents.git
+cd Parallel-Agents
 
 # Create feature branch
 git checkout -b feature/amazing-feature

@@ -112,7 +112,7 @@ test_parallel_agent_execution() {
 
 ## Bug Reports
 
-We use GitHub issues to track public bugs. Report a bug by [opening a new issue](https://github.com/your-username/parallel-agents-workflow/issues/new).
+We use GitHub issues to track public bugs. Report a bug by [opening a new issue](https://github.com/your-username/Parallel-Agents/issues/new).
 
 **Great Bug Reports** tend to have:
 
@@ -217,8 +217,8 @@ Documentation improvements are always welcome! This includes:
 ## Getting Help
 
 - 📚 Check the [documentation](README.md)
-- 🔍 Search [existing issues](https://github.com/your-username/parallel-agents-workflow/issues)
-- 💬 Start a [discussion](https://github.com/your-username/parallel-agents-workflow/discussions)
+- 🔍 Search [existing issues](https://github.com/your-username/Parallel-Agents/issues)
+- 💬 Start a [discussion](https://github.com/your-username/Parallel-Agents/discussions)
 - 📧 Contact maintainers if needed
 
 ## License
